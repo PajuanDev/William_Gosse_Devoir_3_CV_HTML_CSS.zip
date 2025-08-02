@@ -1,0 +1,214 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Raleway", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f5f5f5;
+}
+
+header,
+main,
+footer {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+/*  HEADER  */
+header {
+  position: relative;
+  background: #0099a8;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px 40px 350px; 
+}
+
+.avatar-link { 
+    display: inline-block; 
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: transform 0.3s; 
+}
+
+.avatar:hover { 
+    
+  font-family: "Lato", sans-serif;
+  font-size: 2.5rem;
+}
+
+h2{
+  font-family:"Lato",sans-serif;
+  font-size:1.2rem;   
+  text-transform:uppercase;
+  margin:8px 0 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.9rem;
+}
+
+nav a,
+nav span { 
+    color: inherit; 
+    text-decoration: none; 
+}
+
+nav a[href^="mailto"]::before { 
+    content: "✉️"; 
+}
+
+nav a[href^="tel"]::before {
+     content: "☎️"; 
+}
+
+
+nav a[href*="maps"]::before { 
+    content: "📍"; 
+}
+
+nav span::before { 
+    content: "🚗"; 
+}
+
+
+main { 
+    display: flex; 
+}
+
+/*  Sidebar  */
+aside {
+  width: 320px;
+  background: #e3e3e3;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+}
+
+aside h3 {
+  font-family: "Lato", sans-serif;
+  color: #0099a8;
+  margin: 18px 0 10px;
+}
+
+aside ul { list-style: none; margin-bottom: 14px; }
+
+aside li {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  position: relative;
+  padding-left: 16px;
+  margin: 6px 0;
+  font-size: 0.9rem;
+}
+
+aside li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 6px;
+  height: 6px;
+  background: #0099a8;
+}
+
+
+aside ul:first-of-type li { 
+    padding-left: 0; 
+}
+
+aside ul:first-of-type li::before { 
+    display: none; 
+}
+
+aside ul:nth-of-type(2) span { 
+    font-weight: 600; 
+}
+
+/*  Colonne principale  */
+section {
+  flex: 1;
+  background: #fff;
+  padding: 25px 30px;
+}
+
+section h3 {
+  font-family: "Lato", sans-serif;
+  color: #0099a8;
+  margin: 32px 0 12px;
+  font-size: 1.5rem; 
+}
+section h3:first-of-type { margin-top: 0; }
+
+
+.profil p { text-indent: 2rem; }
+
+
+.item{
+  margin-bottom:20px;   
+  padding-left:0;       
+  transition:background .3s,padding-left .3s;
+}
+
+.item-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:2px; 
+}
+
+.item-header strong { font-weight: 700; }
+.item-header time { color: #0099a8; font-size: 0.85rem; }
+.item-desc{font-style:italic} 
+
+
+.item:hover{
+  background:#e8f8fa;
+  padding-left:6px;
+  border-left:3px solid #0099a8;
+}
+
+/*  FOOTER  */
+footer {
+  background: #0099a8;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+footer a { 
+    color: inherit; 
+    text-decoration: none; 
+    margin: 0 8px; 
+}
+
+footer a:hover { 
+    opacity: 0.7; 
+}
+
+footer small { 
+    display: block; 
+    margin-top: 8px; 
+    font-size: 0.75rem; 
+}
+
+
